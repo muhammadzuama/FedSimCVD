@@ -1,0 +1,11 @@
+,temperature,data_influence,min_weight,min_weight/bobot_seragam
+fedpairwise_T0.01_d0.5_m0.005,0.01,0.5,0.005,0.22
+fedpairwise_T0.01_d0.5_m0.002,0.01,0.5,0.002,0.088
+fedpairwise_T0.01_d0_m0.01,0.01,0.0,0.01,0.44
+fedpairwise_T0.01_d0.3_m0.002,0.01,0.3,0.002,0.088
+fedpairwise_T0.01_d0.5,0.01,0.5,0.0,0.0
+fedpairwise_T0.01_d0.3,0.01,0.3,0.0,0.0
+fedpairwise_T0.01_d0.3_m0.005,0.01,0.3,0.005,0.22
+fedpairwise_T0.01_d0,0.01,0.0,0.0,0.0
+fedpairwise_T0.01_d0_m0.002,0.01,0.0,0.002,0.088
+fedpairwise_T0.01_d0_m0.005,0.01,0.0,0.005,0.22
